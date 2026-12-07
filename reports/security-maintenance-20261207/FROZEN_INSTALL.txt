@@ -1,0 +1,7 @@
+Command: pnpm install --frozen-lockfile
+Exit code: 0
+Scope: all 10 workspace projects
+Lockfile is up to date, resolution step is skipped
+Packages: +599
+. postinstall: {"status":"PASSED_INSTALLED_VERIFIED","platform":"linux-x64","archiveSource":"PINNED_OFFICIAL_GITHUB_RELEASE","archiveSha256":"eb679c2f38575df622d105b7fac0c39e128473394b1e4475a1c1a9ecba11b2fd","binarySha256":"36864ff24670e6c58132748a783465674f3e8bcd92e9c85e54f3ce7ebce4846c"}
+Done in 2m 51.1s using pnpm v10.34.5

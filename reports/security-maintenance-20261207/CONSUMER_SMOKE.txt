@@ -1,0 +1,1 @@
+PASS: workspace TypeDoc 0.28.20 generated HTML with minimatch 11.0.10; execa resolved cross-spawn 7.1.1 and a normal child process exited successfully.

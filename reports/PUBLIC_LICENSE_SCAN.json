@@ -69,7 +69,7 @@
     "declaredLicenseInventory": "reports/C2PA_NATIVE_RUST_DEPENDENCIES.json"
   },
   "externalNetworkCalls": 0,
-  "inventorySha256": "4454c8c9b20b22250a7476e92d3a7d9b3cd402d13cb86c8c05e8a2b8804c1a57",
+  "inventorySha256": "99441d2fd0142eb4b350696a32e427d9d183cbd074813c90fa2ca60d7868717d",
   "orderingAlgorithm": "UTF8_BYTEWISE_PATH_ORDER_V2",
   "nativeInventorySha256": "bb1ab5d610e57a05f21a4f42b26ccb6b0f9b5f677324eae2ffbd6fe447c9acd8",
   "legalApprovalClaimed": false,

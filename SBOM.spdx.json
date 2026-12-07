@@ -3,7 +3,7 @@
   "dataLicense": "CC0-1.0",
   "SPDXID": "SPDXRef-DOCUMENT",
   "name": "TancMark-0.1.0-rc.2",
-  "documentNamespace": "https://spdx.org/spdxdocs/tancmark-0.1.0-rc.2-4454c8c9b20b22250a7476e92d3a7d9b3cd402d13cb86c8c05e8a2b8804c1a57",
+  "documentNamespace": "https://spdx.org/spdxdocs/tancmark-0.1.0-rc.2-99441d2fd0142eb4b350696a32e427d9d183cbd074813c90fa2ca60d7868717d",
   "creationInfo": {
     "created": "2026-08-31T00:00:00Z",
     "creators": [
@@ -4466,9 +4466,9 @@
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-50cb51119b3e7a0445ea",
+      "SPDXID": "SPDXRef-Package-8e96c4d47ddc9ad2758a",
       "name": "cross-spawn",
-      "versionInfo": "7.0.6",
+      "versionInfo": "7.1.1",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
@@ -4479,7 +4479,7 @@
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/cross-spawn@7.0.6"
+          "referenceLocator": "pkg:npm/cross-spawn@7.1.1"
         }
       ]
     },
@@ -7237,20 +7237,20 @@
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-40e123d5da6d4a825ec9",
+      "SPDXID": "SPDXRef-Package-b5711fac0045debae922",
       "name": "minimatch",
-      "versionInfo": "11.0.1",
+      "versionInfo": "11.0.10",
       "downloadLocation": "NOASSERTION",
       "filesAnalyzed": false,
       "licenseConcluded": "NOASSERTION",
       "licenseDeclared": "BlueOak-1.0.0",
       "copyrightText": "NOASSERTION",
-      "homepage": "git@github.com:isaacs/minimatch",
+      "homepage": "git+ssh://git@github.com/isaacs/minimatch.git",
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
           "referenceType": "purl",
-          "referenceLocator": "pkg:npm/minimatch@11.0.1"
+          "referenceLocator": "pkg:npm/minimatch@11.0.10"
         }
       ]
     },
@@ -20726,7 +20726,7 @@
     {
       "spdxElementId": "SPDXRef-Package-TancMark",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-50cb51119b3e7a0445ea"
+      "relatedSpdxElement": "SPDXRef-Package-8e96c4d47ddc9ad2758a"
     },
     {
       "spdxElementId": "SPDXRef-Package-TancMark",
@@ -21496,7 +21496,7 @@
     {
       "spdxElementId": "SPDXRef-Package-TancMark",
       "relationshipType": "DEPENDS_ON",
-      "relatedSpdxElement": "SPDXRef-Package-40e123d5da6d4a825ec9"
+      "relatedSpdxElement": "SPDXRef-Package-b5711fac0045debae922"
     },
     {
       "spdxElementId": "SPDXRef-Package-TancMark",

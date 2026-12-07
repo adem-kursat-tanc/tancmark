@@ -27,3 +27,7 @@ Rollback must restore only the reviewed release files. Preserve unrelated work a
 ## November 2026 verification
 
 The maintenance receipt binds exact baseline and patched dependency-file hashes, actual successful build/security test outputs, and the current zero-advisory npm scan. Historical reports and protected product-engine hashes remain unchanged. Targeted regressions cover proxy trust subnets, malformed URI schemes, cross-family IP checks, query serialization and bounded Zod collection validation. Review deployment proxy topology separately: the application still uses its existing single-hop trust configuration.
+
+### December 2026 dependency maintenance
+
+Dependabot alert 42 concerns the repository’s published minimatch dependency version. The current maintenance candidate uses minimatch 11.0.10 and cross-spawn 7.1.1; do not suppress audit findings or dismiss the alert before the patched dependency graph reaches the default branch. The [recorded npm scan](../reports/security-maintenance-20261207/PNPM_AUDIT.json) is point-in-time evidence, not a claim about all deployments or future advisories.
