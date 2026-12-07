@@ -303,3 +303,7 @@ Before any production deployment or owner-approved GitHub publication:
 Current clean-install inventory covers 1,110 dependencies: 599 JavaScript packages and 511 native Rust packages. Unresolved license count is zero. This is not a legal-approval claim.
 
 For security deployment details, use [Security and Deployment Guide](SECURITY_DEPLOYMENT_GUIDE.md). For all documentation, use the [Documentation Index](DOCUMENTATION_INDEX.md).
+
+### December 2026 dependency maintenance
+
+Use the frozen workspace lockfile: it selects minimatch 11.0.10 for TypeDoc and cross-spawn 7.1.1 for execa. Run `pnpm audit --audit-level=low` and `node runtime/validation/dependency-security-maintenance-contract.mjs` after a frozen install. The [transition receipt](../reports/DEPENDABOT_42_DEPENDENCY_TRANSITION_20261207.json) is separate from the November evidence.

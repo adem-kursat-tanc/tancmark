@@ -116,3 +116,6 @@ try {
 }
 
 await import("./release-version-transition-contract.mjs");
+
+await import("./dependabot-42-transition-contract.mjs");
+await import("./dependabot-42-smoke.mjs");

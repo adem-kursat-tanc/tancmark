@@ -2,8 +2,8 @@
   "schemaVersion": "tancmark-public-source-manifest-v2",
   "generatedAtUtc": "2026-08-28T00:00:00Z",
   "status": "PASSED",
-  "fileCount": 1211,
-  "totalBytes": 29338036,
+  "fileCount": 1218,
+  "totalBytes": 29351699,
   "symlinkCount": 0,
   "orderingAlgorithm": "UTF8_BYTEWISE_PATH_ORDER_V2",
   "excludedGeneratedDirectories": [
@@ -14,7 +14,7 @@
     "dist-product",
     "node_modules"
   ],
-  "sha256SumsSha256": "e5ad43dbc26c95dfcc66ab69c83cd9d02a9c9188fac1d18b1b35522b6e76176f",
+  "sha256SumsSha256": "6c6ba35996ac225f7b7f5d7085a00f33aba6aca9b49d4ff0e3ae77ac08e8966d",
   "entries": [
     {
       "mode": "100644",
@@ -121,8 +121,8 @@
     {
       "mode": "100644",
       "path": "CHANGELOG.md",
-      "bytes": 11176,
-      "sha256": "f9f5db8d193ccd81f4e2fb59662d0289b2133097f54c2930a607d5b0938bb3e8"
+      "bytes": 11657,
+      "sha256": "f0c8871c14575eb56eab9152602e6765ad244c9ba3cca210758e14bae5cf0f5e"
     },
     {
       "mode": "100644",
@@ -247,8 +247,8 @@
     {
       "mode": "100644",
       "path": "SBOM.spdx.json",
-      "bytes": 812874,
-      "sha256": "847f2a9e90e581e3babe6f3f14cf2502cf2f83151441d729869f1efd3db79b67"
+      "bytes": 812890,
+      "sha256": "4a4b5cf6f9b77038eb6bb29cf4e4f7e1faa39c00c2cac6a6aa81f380c2ea504d"
     },
     {
       "mode": "100644",
@@ -4135,8 +4135,8 @@
     {
       "mode": "100644",
       "path": "docs/OPERATOR_GUIDE.md",
-      "bytes": 17104,
-      "sha256": "888bf6d1f4a2c91e1280fdd6803dea9a66ed338adce29fba06e9175a37c2da4d"
+      "bytes": 17517,
+      "sha256": "21d3de135982ed11150b0717ddc034205bf2be87f66f919e63a2db1147bdbd5d"
     },
     {
       "mode": "100644",
@@ -4165,8 +4165,8 @@
     {
       "mode": "100644",
       "path": "docs/SECURITY_DEPLOYMENT_GUIDE.md",
-      "bytes": 4621,
-      "sha256": "45b75f94740bb07447ba97e7d1904fefc38eb0abe2362bc3d80113f91962bc9f"
+      "bytes": 5113,
+      "sha256": "c56fea0bc767a217290f7ba624da5e6338b3c044d62f847cb4b2ff7c515a9d79"
     },
     {
       "mode": "100644",
@@ -6229,14 +6229,14 @@
     {
       "mode": "100644",
       "path": "pnpm-lock.yaml",
-      "bytes": 246347,
-      "sha256": "c660ca54b61e3513e7bb884d4fda752b16ac952c62e437b7fd875f22cddad322"
+      "bytes": 246366,
+      "sha256": "1cf1c81c35f74f72790e4fd1a9602b434fd6221bc81cd609d7b70e90c0d02068"
     },
     {
       "mode": "100644",
       "path": "pnpm-workspace.yaml",
-      "bytes": 5436,
-      "sha256": "b4820e529e2dc66b9ed3b7e9acd31d434424f23bfde1969f39b0868f49d669e5"
+      "bytes": 5458,
+      "sha256": "5b84c86296b84f00c06ff9f51486fd567f3f009e993caea30990e39b22121bea"
     },
     {
       "mode": "100644",
@@ -6273,6 +6273,12 @@
       "path": "reports/CODESPACES_PREBUILD_LOCAL_FAST_START_20260902.json",
       "bytes": 1364,
       "sha256": "37a8d11c6dc5b195cef13a6eb579477f6444b8805b017f3a41d6b0ab8a7d1902"
+    },
+    {
+      "mode": "100644",
+      "path": "reports/DEPENDABOT_42_DEPENDENCY_TRANSITION_20261207.json",
+      "bytes": 2019,
+      "sha256": "613df81d4ad124921e57fb405a8c6905d87c734ee84508c099a2047d56780bad"
     },
     {
       "mode": "100644",
@@ -6416,7 +6422,7 @@
       "mode": "100644",
       "path": "reports/PUBLIC_LICENSE_SCAN.json",
       "bytes": 2551,
-      "sha256": "eee3be599ee585647af880292fe1a502429624510a57af60d73d2431ddb06c88"
+      "sha256": "797b0aa7448686ead711cb30b0972344bb654945cd216c6f913a10326c344584"
     },
     {
       "mode": "100644",
@@ -6816,6 +6822,24 @@
     },
     {
       "mode": "100644",
+      "path": "reports/security-maintenance-20261207/CONSUMER_SMOKE.txt",
+      "bytes": 152,
+      "sha256": "970deecdeb77f9679b9efaafda363c99407745e926c2a274b54388f604376dc8"
+    },
+    {
+      "mode": "100644",
+      "path": "reports/security-maintenance-20261207/FROZEN_INSTALL.txt",
+      "bytes": 480,
+      "sha256": "2e95d1f54d7439d35d030116e8349c4859f9d6ff8fa81529456e8e0b31062b55"
+    },
+    {
+      "mode": "100644",
+      "path": "reports/security-maintenance-20261207/PNPM_AUDIT.json",
+      "bytes": 310,
+      "sha256": "78414a089afe0bb7c8f8fca02edfe5639b905cdd6ef3b374b891f1f063981ebf"
+    },
+    {
+      "mode": "100644",
       "path": "runtime/build/ffmpeg-8.1.2/build_ffmpeg_product_candidate.sh",
       "bytes": 1678,
       "sha256": "bae3deb36e580c30af3fbfdfcb1b9ee91848f43ca90721b612734a073219131b"
@@ -6888,15 +6912,33 @@
     },
     {
       "mode": "100644",
+      "path": "runtime/validation/dependabot-42-smoke.mjs",
+      "bytes": 1922,
+      "sha256": "e78644f2492b0787f8003fa560d349e22c26690650c7187dcbc97538a597154d"
+    },
+    {
+      "mode": "100644",
+      "path": "runtime/validation/dependabot-42-transition-contract.mjs",
+      "bytes": 2548,
+      "sha256": "ee373eacdd79bc0907dea16cd54b2c10503c98683a906d13514c44832e3305c1"
+    },
+    {
+      "mode": "100644",
+      "path": "runtime/validation/dependabot-42-transition.mjs",
+      "bytes": 4172,
+      "sha256": "6fe4914038fd11bb273d8c5378122489afb99b74e895f282cfe5363eac903265"
+    },
+    {
+      "mode": "100644",
       "path": "runtime/validation/dependency-security-maintenance-contract.mjs",
-      "bytes": 9295,
-      "sha256": "be141b8e9dd94a370f4897b82d1c9445d27e30605b68f609ae770113d3122f86"
+      "bytes": 9396,
+      "sha256": "607d7dba7d96450fa692b8d615700ed3d9fa88c5ecb8ec70320e56a7524263bf"
     },
     {
       "mode": "100644",
       "path": "runtime/validation/dependency-security-maintenance.mjs",
-      "bytes": 11490,
-      "sha256": "4211daaf940a3ed78a25e2f880ba61eed81fc8b10252d168853ce06dfe65ebf0"
+      "bytes": 12006,
+      "sha256": "18f4d93a0568e8dbd3aaca896f7b2a4cad3c6f7df8ace326342952ba263314b7"
     },
     {
       "mode": "100644",

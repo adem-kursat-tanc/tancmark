@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "tancmark-dependabot-42-dependency-transition-v1",
+  "scope": "MINIMATCH_AND_CROSS_SPAWN_PATCHES_ONLY",
+  "baseCommit": "6ac8eb85f7f18c69b364bf330e5776e8012f06fb",
+  "versions": {
+    "minimatch": "11.0.10",
+    "cross-spawn": "7.1.1"
+  },
+  "files": [
+    {
+      "path": "pnpm-workspace.yaml",
+      "before": {
+        "sha256": "b4820e529e2dc66b9ed3b7e9acd31d434424f23bfde1969f39b0868f49d669e5",
+        "gitBlob": "89e6d34bc9f7c91777e11133581ace72dc8e7f68"
+      },
+      "after": {
+        "sha256": "5b84c86296b84f00c06ff9f51486fd567f3f009e993caea30990e39b22121bea",
+        "gitBlob": "f2c470d28cb610085cb4a0bf751721f49bf62096"
+      }
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "before": {
+        "sha256": "c660ca54b61e3513e7bb884d4fda752b16ac952c62e437b7fd875f22cddad322",
+        "gitBlob": "df2020817c864820082a9d1b6baf4059667cfdd7"
+      },
+      "after": {
+        "sha256": "1cf1c81c35f74f72790e4fd1a9602b434fd6221bc81cd609d7b70e90c0d02068",
+        "gitBlob": "7b4b1753d36226a4854f4571f8c0dbadc4d04e48"
+      }
+    }
+  ],
+  "audit": {
+    "path": "reports/security-maintenance-20261207/PNPM_AUDIT.json",
+    "sha256": "78414a089afe0bb7c8f8fca02edfe5639b905cdd6ef3b374b891f1f063981ebf"
+  },
+  "checks": [
+    {
+      "command": "pnpm install --frozen-lockfile",
+      "exitCode": 0,
+      "outputPath": "reports/security-maintenance-20261207/FROZEN_INSTALL.txt",
+      "outputSha256": "2e95d1f54d7439d35d030116e8349c4859f9d6ff8fa81529456e8e0b31062b55"
+    },
+    {
+      "command": "pnpm audit --json",
+      "exitCode": 0,
+      "outputPath": "reports/security-maintenance-20261207/PNPM_AUDIT.json",
+      "outputSha256": "78414a089afe0bb7c8f8fca02edfe5639b905cdd6ef3b374b891f1f063981ebf"
+    },
+    {
+      "command": "node runtime/validation/dependabot-42-smoke.mjs",
+      "exitCode": 0,
+      "outputPath": "reports/security-maintenance-20261207/CONSUMER_SMOKE.txt",
+      "outputSha256": "970deecdeb77f9679b9efaafda363c99407745e926c2a274b54388f604376dc8"
+    }
+  ]
+}

@@ -1,5 +1,10 @@
 # Changelog
 
+## Dependency security maintenance - 2026-12-07
+
+- Updated only the resolved minimatch and cross-spawn versions to 11.0.10 and 7.1.1. This addresses Dependabot alert 42 and the additional advisories reported by the dependency audit.
+- Added separate verification for the current dependency files, preserving the November evidence. The frozen install, consumer smoke checks and npm audit passed in the recorded Linux run; see the exact GitHub commit checks for release validation.
+
 ## v0.1.0-rc.2 - source/security prerelease
 
 - Packages the November dependency security fixes and demo sharp manifest alignment in a source/security prerelease; the published rc.1 archive remains historical and unchanged.

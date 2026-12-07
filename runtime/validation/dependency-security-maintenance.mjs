@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
+import { DEPENDABOT_42_TRANSITION, loadDependabot42Transition } from "./dependabot-42-transition.mjs";
 import { loadReleaseVersionTransition } from "./release-version-transition.mjs";
 
 export const MAINTENANCE_PATH = "reports/DEPENDENCY_SECURITY_MAINTENANCE_20261109.json";
@@ -26,7 +27,7 @@ function safePath(relative) {
 export function inventorySentence(inventory) {
   return `Current clean-install inventory covers ${inventory.dependencyPackageCount.toLocaleString("en-US")} dependencies: ${inventory.javascriptDependencyPackageCount} JavaScript packages and ${inventory.nativeRustDependencyPackageCount} native Rust packages. Unresolved license count is zero. This is not a legal-approval claim.`;
 }
-export function validateDependencyMaintenance(root, receipt) {
+export function validateDependencyMaintenance(root, receipt, dependencyTransition = new Map()) {
   assert.equal(receipt.schemaVersion, "tancmark-dependency-security-maintenance-v2");
   assert.equal(receipt.scope, "DEPENDENCY_AND_GENERATOR_SECURITY_MAINTENANCE");
   assert.equal(receipt.baseCommit, "aeb2ec8367a569c53672b20390168391157da9c7");
@@ -59,11 +60,21 @@ export function validateDependencyMaintenance(root, receipt) {
     assert.equal(record.beforeGitBlob, baseline.get(record.path)?.gitBlob, `maintenance_base_blob_mismatch:${record.path}`);
     const current = bytes(record.path);
     const transition = record.path === "package.json" ? loadReleaseVersionTransition(root, current) : null;
-    const actual = transition?.before ?? current;
+    const dependencyPatch = dependencyTransition.get(record.path);
+    const actual = transition?.before ?? dependencyPatch?.before ?? current;
     assert.equal(sha(actual), record.afterSha256, `maintenance_current_hash_mismatch:${record.path}`);
     assert.equal(gitBlob(actual), record.afterGitBlob, `maintenance_current_blob_mismatch:${record.path}`);
     // The receipt stays historical. Consumers receive verified current hashes.
-    files.set(record.path, transition ? { ...record, maintenanceAfterSha256: record.afterSha256, maintenanceAfterGitBlob: record.afterGitBlob, afterSha256: transition.file.afterSha256, afterGitBlob: transition.file.afterGitBlob } : record);
+    const currentHashes = transition
+      ? { sha256: transition.file.afterSha256, gitBlob: transition.file.afterGitBlob }
+      : dependencyPatch?.after;
+    files.set(record.path, currentHashes ? {
+      ...record,
+      maintenanceAfterSha256: record.afterSha256,
+      maintenanceAfterGitBlob: record.afterGitBlob,
+      afterSha256: currentHashes.sha256,
+      afterGitBlob: currentHashes.gitBlob,
+    } : record);
   }
   assert.deepEqual([...files.keys()].sort(), [...baseline.keys()].sort(), "maintenance_base_file_set_mismatch");
   assert(files.has("pnpm-lock.yaml"), "maintenance_lockfile_missing");
@@ -131,5 +142,5 @@ export function validateDependencyMaintenance(root, receipt) {
 export function loadDependencyMaintenance(root) {
   const receiptBytes = fs.readFileSync(path.join(root, MAINTENANCE_PATH));
   assert.equal(sha(receiptBytes), "3a4bbecb4b3b2204f5684806a8edf03494c9df22400f9f5f420db5e9f663c700", "release_original_maintenance_receipt_changed");
-  return validateDependencyMaintenance(root, JSON.parse(receiptBytes.toString("utf8")));
+  return validateDependencyMaintenance(root, JSON.parse(receiptBytes.toString("utf8")), fs.existsSync(path.join(root, DEPENDABOT_42_TRANSITION)) ? loadDependabot42Transition(root) : new Map());
 }
